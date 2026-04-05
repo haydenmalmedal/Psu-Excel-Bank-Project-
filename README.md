@@ -43,17 +43,17 @@ The dataset includes 10,000 customer records with variables such as:
 - Compared subscription rates across age groups, job types, and marital status
 
 ## Key Insights
-- Only **40.16% of customers subscribed**, meaning the majority (~60%) did not
-- Customers aged **30–38 showed the highest likelihood of subscribing**
-- **Retired and student customers had the highest subscription rates (~51.28%)**
-- **Single individuals were the least likely to subscribe**
-- Age was the **only statistically significant predictor** in regression analysis (p < 0.001)
-- Job type and marital status were **not statistically significant predictors**
-- The regression model had a very low explanatory power (**R² ≈ 0.46%**), meaning most variation in subscription behavior is explained by other factors
+- Only 40.16% of customers subscribed, meaning the majority (~60%) did not
+- Customers aged 30–38 showed the highest likelihood of subscribing
+- Retired and student customers had the highest subscription rates (~51.28%)
+- Single individuals were the least likely to subscribe
+- Age was the only statistically significant predictor in regression analysis (p < 0.001)
+- Job type and marital status were not statistically significant predictors
+- The regression model had a very low explanatory power (R² ≈ 0.46%), meaning most variation in subscription behavior is explained by other factors
 
 ## Business Impact
 This analysis suggests:
-- Targeting **specific age groups (30–38)** could improve campaign performance
-- Demographics alone are **not strong predictors**, so additional behavioral data is needed
+- Targeting specific age groups (30–38) could improve campaign performance
+- Demographics alone are not strong predictors, so additional behavioral data is needed
 - Marketing strategies should incorporate more advanced segmentation beyond basic demographics
 - There is an opportunity to improve targeting efficiency and reduce wasted outreach
